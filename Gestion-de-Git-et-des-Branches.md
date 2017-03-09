@@ -1,6 +1,6 @@
 # ...Ou comment fonctionner correctement en équipe
 
-## Principle: Never work on Master branch!
+## Principle: Never work on Master!
 
 ### Je veux créer une nouvelle branche 👍 
 
